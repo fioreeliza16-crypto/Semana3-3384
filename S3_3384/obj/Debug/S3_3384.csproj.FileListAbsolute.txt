@@ -1,0 +1,8 @@
+C:\clase3384\S3_3384\S3_3384\bin\Debug\S3_3384.exe.config
+C:\clase3384\S3_3384\S3_3384\bin\Debug\S3_3384.exe
+C:\clase3384\S3_3384\S3_3384\bin\Debug\S3_3384.pdb
+C:\clase3384\S3_3384\S3_3384\obj\Debug\S3_3384.csproj.AssemblyReference.cache
+C:\clase3384\S3_3384\S3_3384\obj\Debug\S3_3384.csproj.CoreCompileInputs.cache
+C:\clase3384\S3_3384\S3_3384\obj\Debug\S3_3384.exe
+C:\clase3384\S3_3384\S3_3384\obj\Debug\S3_3384.pdb
+C:\clase3384\S3_3384\S3_3384\obj\Debug\S3_3384.exe.config
